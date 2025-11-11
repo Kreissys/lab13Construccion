@@ -17,7 +17,7 @@ import java.time.LocalDate;
 import java.time.ZoneId;
 import static org.junit.jupiter.api.Assertions.*;
 
-class LoanFlowIT {
+class LoanFlowTest {
     InMemoryBookRepository bookRepo;
     InMemoryMemberRepository memberRepo;
     InMemoryLoanRepository loanRepo;
